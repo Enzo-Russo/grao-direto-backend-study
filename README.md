@@ -4,7 +4,7 @@
   </a>
 </p>
 
-# Grão Direto Backend (study)
+# Backend (study)
 
 Projeto de estudo para simular um backend “nível vaga” usando **NestJS + Prisma (v7) + MySQL (Docker)**.  
 Inclui **Swagger**, validação global, filtro global de erros e **seed** para popular o banco.
